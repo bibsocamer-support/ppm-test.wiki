@@ -1,4 +1,4 @@
-* [Mission, Ethics, Accountability] 
+* [Mission, Ethics, Accountability](#https://github.com/bibsocamer-support/ppm-test/wiki/Mission-and-Values-Statement) 
 * [Membership]
 * [Professional Conduct]
 * [Officers and Council Members]
