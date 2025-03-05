@@ -1,4 +1,4 @@
-* [Mission, Ethics, Accountability] (https://bibsocamer.org/about/strategic-pillars)
+* [Mission, Ethics, Accountability] 
 * [Membership]
 * [Professional Conduct]
 * [Officers and Council Members]
